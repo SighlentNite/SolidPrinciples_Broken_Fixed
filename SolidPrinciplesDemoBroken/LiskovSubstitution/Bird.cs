@@ -1,18 +1,24 @@
 ﻿namespace SolidPrinciplesDemoBroken.LiskovSubstitution
 {
-    class Bird
+    abstract class Bird
     {
-        public virtual void Fly()
+        public abstract void Move();
+    }
+
+    class FlyingBird : Bird
+    {
+        public override void Move()
         {
-            Console.WriteLine("Bird is flying");
+            Console.WriteLine($"{nameof(FlyingBird)} fly");
         }
     }
 
     class Penguin : Bird
     {
-        public override void Fly()
+        public override void Move()
         {
-            throw new NotImplementedException("Penguins can't fly");
+            Console.WriteLine($"{nameof(Penguin)} no fly, it swim");
+            Console.WriteLine();
         }
     }
 }

@@ -1,6 +1,4 @@
-﻿using SolidPrinciplesExamples.Fixed.DependencyInversion;
-
-namespace SolidPrinciplesDemoBroken.DependencyInversion
+﻿namespace SolidPrinciplesDemoBroken.DependencyInversion
 {
     class WeatherTracker
     {

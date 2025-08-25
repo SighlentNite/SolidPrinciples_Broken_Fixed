@@ -24,6 +24,11 @@
 
     class Emailer : Notifier
     {
+        private void DoSomethingEmaily()
+        {
+
+        }
+
         public void alertWeatherConditions(string weatherDescription)
         {
             Console.WriteLine("Email sent: " + weatherDescription);

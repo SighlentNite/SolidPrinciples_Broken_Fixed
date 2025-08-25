@@ -7,7 +7,7 @@
         void Fax();
     }
 
-    class MultifunctionPrinter : IMultifunctionDevice
+    class MultifunctionPrinter
     {
         public void Print()
         {
